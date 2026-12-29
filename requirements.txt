@@ -1,0 +1,6 @@
+# PC tarafı: veri hazırlama, doğrulama ve rapor tabloları. Colab notebook'ları kendi kurulumlarını yapar.
+pydantic>=2
+datasets
+sentence-transformers
+numpy
+matplotlib

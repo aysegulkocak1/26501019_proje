@@ -1,0 +1,5 @@
+.env
+__pycache__/
+data/
+sohbet_kaydi.md
+konusma_kaydi.md
